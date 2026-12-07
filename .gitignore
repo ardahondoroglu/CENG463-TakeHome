@@ -1,0 +1,11 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+CENG463_Midterm_*.zip
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.bbl
+report/*.blg

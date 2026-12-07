@@ -1,0 +1,65 @@
+
+======================================================================
+Q4(b) Decision tree: criterion and complexity controls
+======================================================================
+  best dt: {'ccp_alpha': 0.0001, 'criterion': 'gini', 'max_depth': 14, 'min_samples_leaf': 20}
+  small tree (depth 3) val Macro-F1 0.7593
+
+======================================================================
+Q4(c) Random forest
+======================================================================
+  [rf] {'max_depth': 8, 'max_features': 'sqrt', 'n_estimators': 50} -> val Macro-F1 0.7818
+  [rf] {'max_depth': 8, 'max_features': 'sqrt', 'n_estimators': 150} -> val Macro-F1 0.7814
+  [rf] {'max_depth': 8, 'max_features': 'sqrt', 'n_estimators': 300} -> val Macro-F1 0.7798
+  [rf] {'max_depth': 8, 'max_features': 0.3, 'n_estimators': 50} -> val Macro-F1 0.7885
+  [rf] {'max_depth': 8, 'max_features': 0.3, 'n_estimators': 150} -> val Macro-F1 0.7871
+  [rf] {'max_depth': 8, 'max_features': 0.3, 'n_estimators': 300} -> val Macro-F1 0.7880
+  [rf] {'max_depth': 8, 'max_features': None, 'n_estimators': 50} -> val Macro-F1 0.7880
+  [rf] {'max_depth': 8, 'max_features': None, 'n_estimators': 150} -> val Macro-F1 0.7891
+  [rf] {'max_depth': 8, 'max_features': None, 'n_estimators': 300} -> val Macro-F1 0.7895
+  [rf] {'max_depth': 16, 'max_features': 'sqrt', 'n_estimators': 50} -> val Macro-F1 0.7893
+  [rf] {'max_depth': 16, 'max_features': 'sqrt', 'n_estimators': 150} -> val Macro-F1 0.7929
+  [rf] {'max_depth': 16, 'max_features': 'sqrt', 'n_estimators': 300} -> val Macro-F1 0.7932
+  [rf] {'max_depth': 16, 'max_features': 0.3, 'n_estimators': 50} -> val Macro-F1 0.8003
+  [rf] {'max_depth': 16, 'max_features': 0.3, 'n_estimators': 150} -> val Macro-F1 0.8002
+  [rf] {'max_depth': 16, 'max_features': 0.3, 'n_estimators': 300} -> val Macro-F1 0.8011
+  [rf] {'max_depth': 16, 'max_features': None, 'n_estimators': 50} -> val Macro-F1 0.8001
+  [rf] {'max_depth': 16, 'max_features': None, 'n_estimators': 150} -> val Macro-F1 0.8024
+  [rf] {'max_depth': 16, 'max_features': None, 'n_estimators': 300} -> val Macro-F1 0.8014
+  [rf] {'max_depth': None, 'max_features': 'sqrt', 'n_estimators': 50} -> val Macro-F1 0.7868
+  [rf] {'max_depth': None, 'max_features': 'sqrt', 'n_estimators': 150} -> val Macro-F1 0.7907
+  [rf] {'max_depth': None, 'max_features': 'sqrt', 'n_estimators': 300} -> val Macro-F1 0.7915
+  [rf] {'max_depth': None, 'max_features': 0.3, 'n_estimators': 50} -> val Macro-F1 0.7935
+  [rf] {'max_depth': None, 'max_features': 0.3, 'n_estimators': 150} -> val Macro-F1 0.7962
+  [rf] {'max_depth': None, 'max_features': 0.3, 'n_estimators': 300} -> val Macro-F1 0.7964
+  [rf] {'max_depth': None, 'max_features': None, 'n_estimators': 50} -> val Macro-F1 0.7897
+  [rf] {'max_depth': None, 'max_features': None, 'n_estimators': 150} -> val Macro-F1 0.7926
+  [rf] {'max_depth': None, 'max_features': None, 'n_estimators': 300} -> val Macro-F1 0.7954
+  best rf: {'max_depth': 16, 'max_features': None, 'n_estimators': 150}
+max_features  mean_pairwise_tree_corr  mean_single_tree_val_macro_f1  forest_val_macro_f1
+        sqrt                 0.715511                       0.753476             0.788661
+         0.3                 0.724203                       0.769521             0.799466
+        None                 0.718983                       0.770152             0.800824
+
+======================================================================
+Q4(d) AdaBoost and Gradient Boosting
+======================================================================
+  [ada] lr=0.1: fit 26.3s, best val Macro-F1 0.7776 at 876 stages
+  [ada] lr=0.5: fit 26.3s, best val Macro-F1 0.7908 at 948 stages
+  [ada] lr=1.0: fit 25.9s, best val Macro-F1 0.7957 at 885 stages
+  [gb] lr=0.05: fit 40.7s, best val Macro-F1 0.8148 at 884 stages
+  [gb] lr=0.1: fit 42.1s, best val Macro-F1 0.8181 at 798 stages
+  [gb] lr=0.2: fit 40.3s, best val Macro-F1 0.8171 at 422 stages
+  best ada: {'n_estimators': 1000, 'learning_rate': 1.0}
+  best gb: {'n_estimators': 750, 'learning_rate': 0.1, 'max_depth': 3}
+
+======================================================================
+Q4(e) Comparison and feature importance
+======================================================================
+                             model  train_macro_f1  val_macro_f1  val_accuracy  train_time_s  inference_time_ms_per_1k
+                     Decision Tree        0.811511      0.797399      0.856425      0.297042                  1.702716
+                     Random Forest        0.892857      0.802353      0.865854      2.325260                  7.222628
+                          AdaBoost        0.797537      0.794987      0.862267     25.797076                152.121152
+                 Gradient Boosting        0.846116      0.817699      0.874462     30.366248                  9.289650
+Logistic Regression (Q2 reference)        0.787378      0.783368      0.853044      0.385378                  1.798114
+Q4 done.

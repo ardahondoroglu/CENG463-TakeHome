@@ -1,0 +1,16 @@
+{
+  "ridge_alpha": 3.1622776601683795,
+  "lasso_alpha": 0.001,
+  "dt": {
+    "max_depth": 15,
+    "min_samples_leaf": 20
+  },
+  "rf": {
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1,
+    "n_estimators": 300
+  },
+  "selected_by_validation": "Random Forest",
+  "refit_on": "train+validation"
+}

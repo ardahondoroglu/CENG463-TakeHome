@@ -1,0 +1,68 @@
+{
+  "frozen_at": "2026-11-02T23:36:56",
+  "seed": 42,
+  "candidates": {
+    "logreg": {
+      "C": 10,
+      "class_weight": null
+    },
+    "nb": {
+      "rep": "multinomial",
+      "alpha": 0.01,
+      "n_bins": 20
+    },
+    "knn": {
+      "n_neighbors": 31,
+      "weights": "distance"
+    },
+    "dt": {
+      "ccp_alpha": 0.0001,
+      "criterion": "gini",
+      "max_depth": 14,
+      "min_samples_leaf": 20
+    },
+    "rf": {
+      "max_depth": 16,
+      "max_features": null,
+      "n_estimators": 150
+    },
+    "ada": {
+      "n_estimators": 1000,
+      "learning_rate": 1.0
+    },
+    "gb": {
+      "n_estimators": 750,
+      "learning_rate": 0.1,
+      "max_depth": 3
+    }
+  },
+  "selection_metric": "weighted multi-criteria score",
+  "weights": {
+    "performance": 0.4,
+    "robustness": 0.2,
+    "interpretability": 0.15,
+    "cost": 0.15,
+    "complexity": 0.1
+  },
+  "interpretability": {
+    "logreg": 5,
+    "nb": 4,
+    "knn": 2,
+    "dt": 4,
+    "rf": 2,
+    "ada": 2,
+    "gb": 1
+  },
+  "impl_simplicity": {
+    "logreg": 5,
+    "nb": 5,
+    "knn": 4,
+    "dt": 4,
+    "rf": 3,
+    "ada": 3,
+    "gb": 2
+  },
+  "selected_model": "logreg",
+  "refit_for_test": "train+validation",
+  "threshold": 0.5
+}

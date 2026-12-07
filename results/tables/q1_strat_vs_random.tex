@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Class-proportion deviation (percentage points) of train/val/test from the sampled data, over 200 random seeds per setting. Smaller $n$ are random subsamples of Adult.}
+\label{tab:q1_strat_vs_random}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llllll}
+\toprule
+n & method & mean\_max\_dev\_pp & p95\_max\_dev\_pp & worst\_max\_dev\_pp & min\_val\_positives \\
+\midrule
+48790 & random & 0.433 & 0.818 & 1.539 & 2186 \\
+48790 & stratified & 0.002 & 0.002 & 0.002 & 2336 \\
+2000 & random & 2.131 & 4.203 & 6.750 & 70 \\
+2000 & stratified & 0.071 & 0.150 & 0.150 & 84 \\
+300 & random & 5.042 & 9.333 & 21 & 6 \\
+300 & stratified & 0.482 & 1 & 1 & 11 \\
+\bottomrule
+\end{tabular}}
+\end{table}

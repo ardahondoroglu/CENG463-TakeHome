@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Dataset audit of the raw Adult data (before de-duplication).}
+\label{tab:q1_audit}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llllllllllll}
+\toprule
+feature & type & n\_missing & pct\_missing & n\_unique & min & median & max & skew & top\_value & top\_pct & notes \\
+\midrule
+age & numeric & 0 & 0 & 74 & 17 & 37 & 90 & 0.56 &  & -- & 55 rows at max (cap?) \\
+workclass & categorical & 2799 & 5.73 & 8 & -- & -- & -- & -- & Private & 73.64 & 1 levels with $<$20 rows; missing values \\
+fnlwgt & numeric & 0 & 0 & 28523 & 12285 & 178144.50 & 1.49e+06 & 1.44 &  & -- &  \\
+education & categorical & 0 & 0 & 16 & -- & -- & -- & -- & HS-grad & 32.32 &  \\
+education-num & numeric & 0 & 0 & 16 & 1 & 10 & 16 & -0.32 &  & -- &  \\
+marital-status & categorical & 0 & 0 & 7 & -- & -- & -- & -- & Married-civ-spouse & 45.82 &  \\
+occupation & categorical & 2809 & 5.75 & 14 & -- & -- & -- & -- & Prof-specialty & 13.41 & 1 levels with $<$20 rows; missing values \\
+relationship & categorical & 0 & 0 & 6 & -- & -- & -- & -- & Husband & 40.37 &  \\
+race & categorical & 0 & 0 & 5 & -- & -- & -- & -- & White & 85.50 & dominant level \\
+sex & categorical & 0 & 0 & 2 & -- & -- & -- & -- & Male & 66.85 &  \\
+capital-gain & numeric & 0 & 0 & 123 & 0 & 0 & 99999 & 11.89 &  & -- & 91.7\% zeros; 244 rows at max (cap?); heavy skew \\
+capital-loss & numeric & 0 & 0 & 99 & 0 & 0 & 4356 & 4.57 &  & -- & 95.3\% zeros; heavy skew \\
+hours-per-week & numeric & 0 & 0 & 96 & 1 & 40 & 99 & 0.24 &  & -- & 137 rows at max (cap?) \\
+native-country & categorical & 857 & 1.75 & 41 & -- & -- & -- & -- & United-States & 91.35 & 2 levels with $<$20 rows; dominant level; missing values \\
+class & categorical & 0 & 0 & 2 & -- & -- & -- & -- & $<$=50K & 76.07 &  \\
+\bottomrule
+\end{tabular}}
+\end{table}

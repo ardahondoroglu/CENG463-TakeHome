@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Multi-criteria table. Robustness = mean share of clean validation Macro-F1 retained over all non-zero corruption severities of both scenarios. Raw criteria, min-max normalised criteria (1 = best; cost uses log10 seconds) and the weighted score with weights performance=0.4, robustness=0.2, interpretability=0.15, cost=0.15, complexity=0.1.}
+\label{tab:q5_mcda}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllllllllllll}
+\toprule
+model & cv\_macro\_f1 & robust\_retention & train\_plus\_infer\_s & interpretability\_1to5 & impl\_simplicity\_1to5 & weighted\_score & rank & norm\_performance & norm\_robustness & norm\_interpretability & norm\_cost & norm\_complexity \\
+\midrule
+Logistic Regression & 0.786 & 0.927 & 0.389 & 5 & 5 & 0.610 & 1 & 0.318 & 0.508 & 1 & 0.876 & 1 \\
+Decision Tree & 0.793 & 0.922 & 0.335 & 4 & 4 & 0.592 & 2 & 0.471 & 0.444 & 0.750 & 0.907 & 0.667 \\
+Naive Bayes & 0.771 & 0.970 & 0.210 & 4 & 5 & 0.562 & 3 & 0 & 1 & 0.750 & 1 & 1 \\
+Random Forest & 0.800 & 0.913 & 2.310 & 2 & 3 & 0.475 & 4 & 0.640 & 0.349 & 0.250 & 0.521 & 0.333 \\
+k-NN & 0.775 & 0.961 & 0.513 & 2 & 4 & 0.445 & 5 & 0.098 & 0.895 & 0.250 & 0.821 & 0.667 \\
+Gradient Boosting & 0.817 & 0.883 & 31.205 & 1 & 2 & 0.400 & 6 & 1 & 0 & 0 & 0 & 0 \\
+AdaBoost & 0.794 & 0.917 & 26.090 & 2 & 3 & 0.354 & 7 & 0.497 & 0.395 & 0.250 & 0.036 & 0.333 \\
+\bottomrule
+\end{tabular}}
+\end{table}

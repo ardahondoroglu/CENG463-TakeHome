@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Random forest (100 trees): correlation between individual trees' validation probabilities vs. max\_features (None = plain bagging).}
+\label{tab:q4_rf_tree_correlation}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llll}
+\toprule
+max\_features & mean\_pairwise\_tree\_corr & mean\_single\_tree\_val\_macro\_f1 & forest\_val\_macro\_f1 \\
+\midrule
+sqrt & 0.7155 & 0.7535 & 0.7887 \\
+0.3 & 0.7242 & 0.7695 & 0.7995 \\
+None & 0.7190 & 0.7702 & 0.8008 \\
+\bottomrule
+\end{tabular}}
+\end{table}

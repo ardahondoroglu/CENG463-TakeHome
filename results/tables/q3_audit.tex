@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{California Housing audit (20640 block groups). For the target the last column counts values at the 5.0 cap ($\geq$\$500k) instead of 3$\times$IQR outliers.}
+\label{tab:q3_audit}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllllllll}
+\toprule
+feature & n\_missing & mean & std & min & median & max & skew & n\_beyond\_3IQR \\
+\midrule
+MedInc & 0 & 3.871 & 1.900 & 0.500 & 3.535 & 15 & 1.647 & 140 \\
+HouseAge & 0 & 28.639 & 12.586 & 1 & 29 & 52 & 0.060 & 0 \\
+AveRooms & 0 & 5.429 & 2.474 & 0.846 & 5.229 & 141.909 & 20.698 & 180 \\
+AveBedrms & 0 & 1.097 & 0.474 & 0.333 & 1.049 & 34.067 & 31.317 & 724 \\
+Population & 0 & 1425.477 & 1132.462 & 3 & 1166 & 35682 & 4.936 & 421 \\
+AveOccup & 0 & 3.071 & 10.386 & 0.692 & 2.818 & 1243.333 & 97.640 & 132 \\
+Latitude & 0 & 35.632 & 2.136 & 32.540 & 34.260 & 41.950 & 0.466 & 0 \\
+Longitude & 0 & -119.570 & 2.004 & -124.350 & -118.490 & -114.310 & -0.298 & 0 \\
+TARGET MedHouseVal & 0 & 2.069 & 1.154 & 0.150 & 1.797 & 5 & 0.978 & 992 \\
+\bottomrule
+\end{tabular}}
+\end{table}

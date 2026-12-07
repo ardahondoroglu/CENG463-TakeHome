@@ -1,0 +1,35 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Misclassified validation examples of the finalised Logistic Regression (8 most confident FP, 8 most confident FN, 6 closest to the 0.5 threshold).}
+\label{tab:q2_error_examples}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllllllllllll}
+\toprule
+selection & error\_type & p\_$>$50K & age & education-num & marital-status & occupation & relationship & sex & hours-per-week & capital-gain & capital-loss & workclass \\
+\midrule
+confident FP & FP & 1 & 36 & 9 & Married-civ-spouse & Exec-managerial & Husband & Male & 90 & 41310 & 0 & Self-emp-not-inc \\
+confident FP & FP & 1 & 55 & 9 & Divorced & Exec-managerial & Not-in-family & Male & 60 & 34095 & 0 & Self-emp-not-inc \\
+confident FP & FP & 0.974 & 62 & 15 & Married-civ-spouse & Prof-specialty & Husband & Male & 70 & 0 & 1628 & Private \\
+confident FP & FP & 0.966 & 41 & 16 & Married-civ-spouse & Prof-specialty & Husband & Male & 60 & 0 & 2051 & Private \\
+confident FP & FP & 0.964 & 61 & 16 & Married-civ-spouse & Exec-managerial & Husband & Male & 40 & 4064 & 0 & Local-gov \\
+confident FP & FP & 0.962 & 67 & 14 & Married-civ-spouse & Prof-specialty & Husband & Male & 40 & 0 & 2457 & Private \\
+confident FP & FP & 0.953 & 31 & 16 & Married-civ-spouse & Prof-specialty & Wife & Female & 90 & 0 & 0 & Private \\
+confident FP & FP & 0.945 & 30 & 15 & Married-civ-spouse & Prof-specialty & Husband & Male & 40 & 0 & 1740 & Private \\
+confident FN & FN & 0.001 & 22 & 10 & Never-married & -- & Own-child & Male & 15 & 0 & 0 & -- \\
+confident FN & FN & 0.007 & 26 & 9 & Never-married & Sales & Other-relative & Male & 50 & 0 & 0 & Self-emp-not-inc \\
+confident FN & FN & 0.008 & 27 & 10 & Never-married & Protective-serv & Own-child & Female & 40 & 0 & 0 & Local-gov \\
+confident FN & FN & 0.008 & 23 & 10 & Never-married & Craft-repair & Own-child & Male & 40 & 0 & 0 & Private \\
+confident FN & FN & 0.008 & 53 & 13 & Never-married & Other-service & Not-in-family & Female & 21 & 0 & 0 & Private \\
+confident FN & FN & 0.009 & 24 & 7 & Never-married & Prof-specialty & Own-child & Male & 40 & 0 & 0 & Private \\
+confident FN & FN & 0.012 & 56 & 5 & Divorced & Craft-repair & Not-in-family & Female & 40 & 0 & 0 & Private \\
+confident FN & FN & 0.012 & 26 & 13 & Never-married & Adm-clerical & Own-child & Female & 40 & 0 & 0 & Private \\
+borderline & FP & 0.500 & 52 & 9 & Married-civ-spouse & Exec-managerial & Husband & Male & 40 & 0 & 0 & Private \\
+borderline & FN & 0.500 & 48 & 10 & Married-civ-spouse & Exec-managerial & Husband & Male & 40 & 0 & 0 & Private \\
+borderline & FP & 0.501 & 37 & 13 & Married-civ-spouse & Exec-managerial & Husband & Male & 40 & 0 & 0 & Private \\
+borderline & FP & 0.501 & 31 & 9 & Married-civ-spouse & Machine-op-inspct & Husband & Male & 40 & 5013 & 0 & Private \\
+borderline & FN & 0.499 & 37 & 9 & Married-civ-spouse & Adm-clerical & Wife & Female & 40 & 0 & 0 & Federal-gov \\
+borderline & FP & 0.502 & 56 & 11 & Married-civ-spouse & Prof-specialty & Husband & Male & 40 & 0 & 0 & Self-emp-not-inc \\
+\bottomrule
+\end{tabular}}
+\end{table}

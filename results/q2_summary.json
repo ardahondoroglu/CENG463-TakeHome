@@ -1,0 +1,25 @@
+{
+  "best_params": {
+    "dummy": {},
+    "logreg": {
+      "C": 10,
+      "class_weight": null
+    },
+    "nb": {
+      "rep": "multinomial",
+      "alpha": 0.01,
+      "n_bins": 20
+    },
+    "knn": {
+      "n_neighbors": 31,
+      "weights": "distance"
+    }
+  },
+  "finalised_candidate": "logreg",
+  "val_macro_f1": {
+    "dummy": 0.4320139697322468,
+    "logreg": 0.7833684205050769,
+    "nb": 0.7717965319362009,
+    "knn": 0.7765148677440524
+  }
+}

@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{OLS on polynomial features: training vs validation RMSE (\$100k).}
+\label{tab:q3_poly_degree}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llll}
+\toprule
+degree & n\_features & train\_RMSE & val\_RMSE \\
+\midrule
+1 & 8 & 0.7182 & 0.7267 \\
+2 & 44 & 0.6444 & 0.6709 \\
+3 & 164 & 0.5796 & 0.8682 \\
+4 & 494 & 0.5529 & 4.0488 \\
+5 & 1286 & 0.5288 & 19.3699 \\
+\bottomrule
+\end{tabular}}
+\end{table}

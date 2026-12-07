@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Final test-set results (9758 rows) of all frozen candidates, refitted on train+validation. Evaluated once; not used for any decision.}
+\label{tab:q5_test_metrics}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+model & accuracy & macro\_f1 & roc\_auc & pr\_auc & recall[$>$50K] & precision[$>$50K] \\
+\midrule
+Logistic Regression [SELECTED] & 0.8499 & 0.7797 & 0.9027 & 0.7575 & 0.5963 & 0.7274 \\
+Naive Bayes & 0.8138 & 0.7702 & 0.8963 & 0.7330 & 0.7898 & 0.5818 \\
+k-NN & 0.8442 & 0.7747 & 0.8936 & 0.7369 & 0.6027 & 0.7040 \\
+Decision Tree & 0.8537 & 0.7912 & 0.9054 & 0.7716 & 0.6404 & 0.7179 \\
+Random Forest & 0.8635 & 0.7987 & 0.9129 & 0.7980 & 0.6186 & 0.7662 \\
+AdaBoost & 0.8565 & 0.7862 & 0.9123 & 0.7903 & 0.5912 & 0.7563 \\
+Gradient Boosting & 0.8696 & 0.8105 & 0.9264 & 0.8159 & 0.6494 & 0.7701 \\
+\bottomrule
+\end{tabular}}
+\end{table}

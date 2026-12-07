@@ -1,0 +1,11 @@
+feature_a,feature_b,pearson_r
+Latitude,Longitude,-0.9246644339150366
+AveRooms,AveBedrms,0.8476213257130424
+MedInc,MedHouseVal (target),0.6880752079585484
+AveRooms,MedHouseVal (target),0.15194828974145738
+Latitude,MedHouseVal (target),-0.14416027687465632
+HouseAge,MedHouseVal (target),0.10562341249321128
+AveBedrms,MedHouseVal (target),-0.046700512969486685
+Longitude,MedHouseVal (target),-0.04596661511798309
+Population,MedHouseVal (target),-0.02464967888889485
+AveOccup,MedHouseVal (target),-0.023737412956134355

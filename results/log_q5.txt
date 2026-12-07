@@ -1,0 +1,51 @@
+
+======================================================================
+Q5(a) 5-fold stratified CV on train+validation (frozen hyper-parameters)
+======================================================================
+  logreg: 0.7855 +- 0.0061
+  nb: 0.7710 +- 0.0070
+  knn: 0.7755 +- 0.0082
+  dt: 0.7925 +- 0.0073
+  rf: 0.8002 +- 0.0063
+  ada: 0.7937 +- 0.0039
+  gb: 0.8166 +- 0.0063
+
+======================================================================
+Q5(b) Robustness on validation
+======================================================================
+              scenario  severity  AdaBoost  Decision Tree  Gradient Boosting  Logistic Regression  Naive Bayes  Random Forest     k-NN
+missing feature values      0.00  0.794987       0.797399           0.817699             0.783368     0.771797       0.802353 0.776515
+missing feature values      0.10  0.763100       0.776353           0.787629             0.753978     0.766260       0.774266 0.758005
+missing feature values      0.20  0.731125       0.753428           0.751724             0.720575     0.753790       0.745293 0.743770
+missing feature values      0.40  0.646303       0.706588           0.658751             0.644331     0.709633       0.678186 0.692754
+numeric Gaussian noise      0.00  0.794987       0.797399           0.817699             0.783368     0.771797       0.802353 0.776515
+numeric Gaussian noise      0.10  0.790301       0.787207           0.766151             0.781886     0.775535       0.789627 0.774200
+numeric Gaussian noise      0.25  0.770976       0.762477           0.728879             0.770742     0.770402       0.766160 0.770223
+numeric Gaussian noise      0.50  0.740295       0.717003           0.703108             0.744064     0.750101       0.719618 0.763920
+numeric Gaussian noise      1.00  0.679220       0.631618           0.647014             0.689888     0.722164       0.657658 0.736408
+
+======================================================================
+Q5(c) Paired bootstrap on validation predictions
+======================================================================
+          model_A             model_B  observed_diff  boot_mean  ci95_low  ci95_high  pct_resamples_A_better
+Gradient Boosting       Random Forest       0.015346   0.015391  0.008873   0.021825                   100.0
+Gradient Boosting Logistic Regression       0.034331   0.034303  0.027230   0.041501                   100.0
+
+======================================================================
+Q5(d) Multi-criteria selection
+======================================================================
+              model  cv_macro_f1  robust_retention  train_plus_infer_s  interpretability_1to5  impl_simplicity_1to5  weighted_score  rank  norm_performance  norm_robustness  norm_interpretability  norm_cost  norm_complexity
+Logistic Regression     0.785530          0.927367            0.389456                      5                     5        0.610372     1          0.318092         0.508332                   1.00   0.876458         1.000000
+      Decision Tree     0.792511          0.921767            0.334957                      4                     4        0.592449     2          0.471116         0.444232                   0.75   0.906598         0.666667
+        Naive Bayes     0.771018          0.970319            0.209947                      4                     5        0.562500     3          0.000000         1.000000                   0.75   1.000000         1.000000
+      Random Forest     0.800201          0.913467            2.309735                      2                     3        0.474638     4          0.639698         0.349225                   0.25   0.520537         0.333333
+               k-NN     0.775477          0.961152            0.512770                      2                     4        0.445494     5          0.097740         0.895065                   0.25   0.821459         0.666667
+  Gradient Boosting     0.816638          0.882959           31.205484                      1                     2        0.400000     6          1.000000         0.000000                   0.00   0.000000         0.000000
+           AdaBoost     0.793669          0.917441           26.090032                      2                     3        0.353745     7          0.496501         0.394708                   0.25   0.035797         0.333333
+  selected: logreg
+              model  pct_of_draws_winning
+Logistic Regression                 46.76
+      Decision Tree                 22.94
+        Naive Bayes                 22.86
+  Gradient Boosting                  7.44
+Frozen configuration written to results/frozen_config.json. Q5(a-d) done.

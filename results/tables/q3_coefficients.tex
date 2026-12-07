@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Standardised coefficients (\$100k per training SD of the feature).}
+\label{tab:q3_coefficients}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llll}
+\toprule
+feature & OLS & Ridge (a=3.16) & Lasso (a=0.001) \\
+\midrule
+MedInc & 0.8492 & 0.8491 & 0.8446 \\
+HouseAge & 0.1200 & 0.1203 & 0.1208 \\
+AveRooms & -0.2552 & -0.2547 & -0.2446 \\
+AveBedrms & 0.2974 & 0.2966 & 0.2867 \\
+Population & -0.0018 & -0.0016 & -0.0005 \\
+AveOccup & -0.0266 & -0.0266 & -0.0259 \\
+Latitude & -0.8982 & -0.8949 & -0.8865 \\
+Longitude & -0.8746 & -0.8712 & -0.8623 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Per-class validation precision, recall and F1.}
+\label{tab:q2_val_per_class}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+model & precision[$<$=50K] & recall[$<$=50K] & f1[$<$=50K] & precision[$>$50K] & recall[$>$50K] & f1[$>$50K] \\
+\midrule
+Majority dummy & 0.7606 & 1 & 0.8640 & 0 & 0 & 0 \\
+Logistic Regression & 0.8804 & 0.9336 & 0.9062 & 0.7389 & 0.5972 & 0.6605 \\
+Naive Bayes & 0.9242 & 0.8259 & 0.8723 & 0.5866 & 0.7847 & 0.6713 \\
+k-NN & 0.8799 & 0.9243 & 0.9016 & 0.7136 & 0.5993 & 0.6515 \\
+\bottomrule
+\end{tabular}}
+\end{table}

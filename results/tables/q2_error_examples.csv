@@ -1,0 +1,23 @@
+selection,error_type,p_>50K,age,education-num,marital-status,occupation,relationship,sex,hours-per-week,capital-gain,capital-loss,workclass
+confident FP,FP,0.9999955390920311,36,9,Married-civ-spouse,Exec-managerial,Husband,Male,90,41310,0,Self-emp-not-inc
+confident FP,FP,0.9998951725519075,55,9,Divorced,Exec-managerial,Not-in-family,Male,60,34095,0,Self-emp-not-inc
+confident FP,FP,0.9736119030353066,62,15,Married-civ-spouse,Prof-specialty,Husband,Male,70,0,1628,Private
+confident FP,FP,0.966405062815372,41,16,Married-civ-spouse,Prof-specialty,Husband,Male,60,0,2051,Private
+confident FP,FP,0.963953675192075,61,16,Married-civ-spouse,Exec-managerial,Husband,Male,40,4064,0,Local-gov
+confident FP,FP,0.9618456619994863,67,14,Married-civ-spouse,Prof-specialty,Husband,Male,40,0,2457,Private
+confident FP,FP,0.9532303312746162,31,16,Married-civ-spouse,Prof-specialty,Wife,Female,90,0,0,Private
+confident FP,FP,0.9450008257691086,30,15,Married-civ-spouse,Prof-specialty,Husband,Male,40,0,1740,Private
+confident FN,FN,0.0014222015242290726,22,10,Never-married,,Own-child,Male,15,0,0,
+confident FN,FN,0.006936542077662515,26,9,Never-married,Sales,Other-relative,Male,50,0,0,Self-emp-not-inc
+confident FN,FN,0.007688952730785046,27,10,Never-married,Protective-serv,Own-child,Female,40,0,0,Local-gov
+confident FN,FN,0.007886469455112809,23,10,Never-married,Craft-repair,Own-child,Male,40,0,0,Private
+confident FN,FN,0.008307601512473792,53,13,Never-married,Other-service,Not-in-family,Female,21,0,0,Private
+confident FN,FN,0.009137462074429812,24,7,Never-married,Prof-specialty,Own-child,Male,40,0,0,Private
+confident FN,FN,0.012339520803932146,56,5,Divorced,Craft-repair,Not-in-family,Female,40,0,0,Private
+confident FN,FN,0.012464011494686853,26,13,Never-married,Adm-clerical,Own-child,Female,40,0,0,Private
+borderline,FP,0.5002449550374455,52,9,Married-civ-spouse,Exec-managerial,Husband,Male,40,0,0,Private
+borderline,FN,0.49950686544611683,48,10,Married-civ-spouse,Exec-managerial,Husband,Male,40,0,0,Private
+borderline,FP,0.5006648201868084,37,13,Married-civ-spouse,Exec-managerial,Husband,Male,40,0,0,Private
+borderline,FP,0.5006942841006815,31,9,Married-civ-spouse,Machine-op-inspct,Husband,Male,40,5013,0,Private
+borderline,FN,0.49927433685960065,37,9,Married-civ-spouse,Adm-clerical,Wife,Female,40,0,0,Federal-gov
+borderline,FP,0.502284196482295,56,11,Married-civ-spouse,Prof-specialty,Husband,Male,40,0,0,Self-emp-not-inc

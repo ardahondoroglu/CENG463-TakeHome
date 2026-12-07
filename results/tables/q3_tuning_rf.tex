@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Random-forest regressor: validation tuning grid.}
+\label{tab:q3_tuning_rf}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+max\_depth & max\_features & min\_samples\_leaf & n\_estimators & val\_RMSE \\
+\midrule
+None & sqrt & 1 & 300 & 0.4971 \\
+20 & 0.5 & 1 & 300 & 0.4977 \\
+None & 0.5 & 1 & 300 & 0.4999 \\
+20 & sqrt & 1 & 300 & 0.5000 \\
+None & 1 & 1 & 300 & 0.5083 \\
+20 & 1 & 1 & 300 & 0.5084 \\
+20 & 0.5 & 5 & 300 & 0.5103 \\
+None & 0.5 & 5 & 300 & 0.5120 \\
+None & 1 & 5 & 300 & 0.5161 \\
+20 & 1 & 5 & 300 & 0.5161 \\
+20 & sqrt & 5 & 300 & 0.5162 \\
+None & sqrt & 5 & 300 & 0.5174 \\
+10 & 0.5 & 1 & 300 & 0.5376 \\
+10 & 0.5 & 5 & 300 & 0.5377 \\
+10 & 1 & 5 & 300 & 0.5385 \\
+10 & 1 & 1 & 300 & 0.5389 \\
+10 & sqrt & 1 & 300 & 0.5497 \\
+10 & sqrt & 5 & 300 & 0.5546 \\
+\bottomrule
+\end{tabular}}
+\end{table}

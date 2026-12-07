@@ -1,0 +1,23 @@
+,age,workclass,fnlwgt,education-num,marital-status,occupation,relationship,race,sex,capital-gain,capital-loss,hours-per-week,native-country,true,pred,p_>50K,error_type,confidence,selection
+737,36,Self-emp-not-inc,240191,9,Married-civ-spouse,Exec-managerial,Husband,Asian-Pac-Islander,Male,41310,0,90,South,<=50K,>50K,0.9999955390920311,FP,0.9999955390920311,confident FP
+6332,55,Self-emp-not-inc,145574,9,Divorced,Exec-managerial,Not-in-family,White,Male,34095,0,60,United-States,<=50K,>50K,0.9998951725519075,FP,0.9998951725519075,confident FP
+3579,62,Private,162245,15,Married-civ-spouse,Prof-specialty,Husband,White,Male,0,1628,70,United-States,<=50K,>50K,0.9736119030353066,FP,0.9736119030353066,confident FP
+108,41,Private,177989,16,Married-civ-spouse,Prof-specialty,Husband,White,Male,0,2051,60,United-States,<=50K,>50K,0.966405062815372,FP,0.966405062815372,confident FP
+6779,61,Local-gov,180079,16,Married-civ-spouse,Exec-managerial,Husband,White,Male,4064,0,40,United-States,<=50K,>50K,0.963953675192075,FP,0.963953675192075,confident FP
+1334,67,Private,227113,14,Married-civ-spouse,Prof-specialty,Husband,White,Male,0,2457,40,United-States,<=50K,>50K,0.9618456619994863,FP,0.9618456619994863,confident FP
+8025,31,Private,150309,16,Married-civ-spouse,Prof-specialty,Wife,White,Female,0,0,90,United-States,<=50K,>50K,0.9532303312746162,FP,0.9532303312746162,confident FP
+4550,30,Private,177216,15,Married-civ-spouse,Prof-specialty,Husband,Black,Male,0,1740,40,Haiti,<=50K,>50K,0.9450008257691086,FP,0.9450008257691086,confident FP
+2102,22,,52596,10,Never-married,,Own-child,White,Male,0,0,15,,>50K,<=50K,0.0014222015242290726,FN,0.9985777984757709,confident FN
+8043,26,Self-emp-not-inc,68729,9,Never-married,Sales,Other-relative,Asian-Pac-Islander,Male,0,0,50,United-States,>50K,<=50K,0.006936542077662515,FN,0.9930634579223375,confident FN
+6937,27,Local-gov,229223,10,Never-married,Protective-serv,Own-child,White,Female,0,0,40,United-States,>50K,<=50K,0.007688952730785046,FN,0.9923110472692149,confident FN
+1531,23,Private,239539,10,Never-married,Craft-repair,Own-child,Asian-Pac-Islander,Male,0,0,40,,>50K,<=50K,0.007886469455112809,FN,0.9921135305448872,confident FN
+5896,53,Private,83434,13,Never-married,Other-service,Not-in-family,Asian-Pac-Islander,Female,0,0,21,Japan,>50K,<=50K,0.008307601512473792,FN,0.9916923984875262,confident FN
+2363,24,Private,360077,7,Never-married,Prof-specialty,Own-child,White,Male,0,0,40,United-States,>50K,<=50K,0.009137462074429812,FN,0.9908625379255702,confident FN
+9125,56,Private,92215,5,Divorced,Craft-repair,Not-in-family,White,Female,0,0,40,United-States,>50K,<=50K,0.012339520803932146,FN,0.9876604791960678,confident FN
+8563,26,Private,176795,13,Never-married,Adm-clerical,Own-child,White,Female,0,0,40,United-States,>50K,<=50K,0.012464011494686853,FN,0.9875359885053131,confident FN
+5138,52,Private,256916,9,Married-civ-spouse,Exec-managerial,Husband,White,Male,0,0,40,United-States,<=50K,>50K,0.5002449550374455,FP,0.5002449550374455,borderline
+3756,48,Private,36503,10,Married-civ-spouse,Exec-managerial,Husband,White,Male,0,0,40,United-States,>50K,<=50K,0.49950686544611683,FN,0.5004931345538832,borderline
+1925,37,Private,268390,13,Married-civ-spouse,Exec-managerial,Husband,White,Male,0,0,40,Mexico,<=50K,>50K,0.5006648201868084,FP,0.5006648201868084,borderline
+5357,31,Private,356882,9,Married-civ-spouse,Machine-op-inspct,Husband,White,Male,5013,0,40,United-States,<=50K,>50K,0.5006942841006815,FP,0.5006942841006815,borderline
+2498,37,Federal-gov,362006,9,Married-civ-spouse,Adm-clerical,Wife,White,Female,0,0,40,United-States,>50K,<=50K,0.49927433685960065,FN,0.5007256631403993,borderline
+1163,56,Self-emp-not-inc,306633,11,Married-civ-spouse,Prof-specialty,Husband,White,Male,0,0,40,United-States,<=50K,>50K,0.502284196482295,FP,0.502284196482295,borderline

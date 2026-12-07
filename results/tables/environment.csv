@@ -1,0 +1,13 @@
+item,value
+OS,Windows-10-10.0.19045-SP0
+CPU,"Intel64 Family 6 Model 141 Stepping 1, GenuineIntel"
+logical cores,16
+RAM,15.7 GB
+GPU,not used
+Python,3.14.7
+random seed,42
+scikit-learn,1.9.1
+numpy,2.5.4
+pandas,3.1.0
+scipy,1.18.1
+matplotlib,3.11.2

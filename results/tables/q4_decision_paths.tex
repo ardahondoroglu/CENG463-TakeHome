@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Three decision paths of the depth-3 tree (the three most populated leaves on validation).}
+\label{tab:q4_decision_paths}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+example\_val\_row & leaf & rule & leaf\_train\_n & leaf\_pct\_$>$50K & val\_rows\_in\_leaf & true\_label \\
+\midrule
+0 & 3 & marital-status\_Married-civ-spouse $<$= 0.50 AND capital-gain $<$= 7073.50 AND education-num $<$= 13.50 & 14758 & 3.57 & 4940 & $<$=50K \\
+5 & 10 & marital-status\_Married-civ-spouse $>$ 0.50 AND education-num $<$= 11.50 AND capital-gain $<$= 5095.50 & 8599 & 28.98 & 2812 & $>$50K \\
+2 & 13 & marital-status\_Married-civ-spouse $>$ 0.50 AND education-num $>$ 11.50 AND capital-gain $<$= 5095.50 & 3744 & 65.41 & 1280 & $>$50K \\
+\bottomrule
+\end{tabular}}
+\end{table}

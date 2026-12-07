@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Decision tree: top 15 of 224 validation configurations.}
+\label{tab:q4_tuning_dt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llllllll}
+\toprule
+ccp\_alpha & criterion & max\_depth & min\_samples\_leaf & train\_macro\_f1 & val\_macro\_f1 & val\_accuracy & fit\_time\_s \\
+\midrule
+0.0001 & gini & 14 & 20 & 0.8045 & 0.7974 & 0.8564 & 0.2972 \\
+0.0001 & gini & 14 & 1 & 0.8182 & 0.7968 & 0.8557 & 0.3035 \\
+0.0001 & gini & None & 20 & 0.8044 & 0.7962 & 0.8596 & 0.3031 \\
+0.0001 & gini & 14 & 5 & 0.8177 & 0.7955 & 0.8547 & 0.3073 \\
+0.0001 & gini & None & 5 & 0.8234 & 0.7950 & 0.8588 & 0.3325 \\
+0.0001 & gini & None & 1 & 0.8250 & 0.7945 & 0.8580 & 0.3523 \\
+0 & gini & 14 & 20 & 0.8006 & 0.7929 & 0.8556 & 0.3259 \\
+0.0001 & entropy & 14 & 20 & 0.7955 & 0.7925 & 0.8561 & 0.3009 \\
+0.0001 & gini & None & 50 & 0.7964 & 0.7919 & 0.8592 & 0.2920 \\
+0.0001 & gini & 14 & 50 & 0.7964 & 0.7919 & 0.8592 & 0.2815 \\
+0 & entropy & 14 & 50 & 0.7899 & 0.7908 & 0.8584 & 0.2836 \\
+0.0001 & entropy & 14 & 50 & 0.7900 & 0.7906 & 0.8584 & 0.2949 \\
+0 & gini & 14 & 50 & 0.7951 & 0.7903 & 0.8587 & 0.2882 \\
+0 & entropy & 14 & 20 & 0.7979 & 0.7903 & 0.8540 & 0.2941 \\
+0 & gini & 10 & 20 & 0.7836 & 0.7899 & 0.8595 & 0.2687 \\
+\bottomrule
+\end{tabular}}
+\end{table}

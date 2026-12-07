@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Effect of class-imbalance interventions on validation (training: 29274 rows, 23.9\% $>$50K; oversampled to 44530 rows).}
+\label{tab:q2_imbalance}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllllllll}
+\toprule
+model & intervention & accuracy & macro\_f1 & recall[$<$=50K] & recall[$>$50K] & precision[$>$50K] & FN (missed $>$50K) & FP \\
+\midrule
+Logistic Regression & no reweighting & 0.8530 & 0.7834 & 0.9336 & 0.5972 & 0.7389 & 941 & 493 \\
+Logistic Regression & class\_weight=balanced & 0.8110 & 0.7728 & 0.8027 & 0.8373 & 0.5719 & 380 & 1464 \\
+Logistic Regression & random oversampling (train only) & 0.8113 & 0.7730 & 0.8034 & 0.8365 & 0.5725 & 382 & 1459 \\
+k-NN & none & 0.8465 & 0.7765 & 0.9243 & 0.5993 & 0.7136 & 936 & 562 \\
+k-NN & random oversampling (train only) & 0.7932 & 0.7545 & 0.7825 & 0.8271 & 0.5448 & 404 & 1614 \\
+Naive Bayes & none & 0.8160 & 0.7718 & 0.8259 & 0.7847 & 0.5866 & 503 & 1292 \\
+Naive Bayes & random oversampling (train only) & 0.7773 & 0.7433 & 0.7502 & 0.8634 & 0.5211 & 319 & 1854 \\
+\bottomrule
+\end{tabular}}
+\end{table}

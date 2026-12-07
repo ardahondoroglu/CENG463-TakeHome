@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Tree/ensemble comparison on validation (9758 rows). Times are wall-clock on the machine in the environment table.}
+\label{tab:q4_comparison}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+model & params & train\_macro\_f1 & val\_macro\_f1 & val\_accuracy & train\_time\_s & inference\_time\_ms\_per\_1k \\
+\midrule
+Decision Tree & \{'ccp\_alpha': 0.0001, 'criterion': 'gini', 'max\_depth': 14, 'min\_samples\_leaf': 20\} & 0.8115 & 0.7974 & 0.8564 & 0.2970 & 1.7027 \\
+Random Forest & \{'max\_depth': 16, 'max\_features': None, 'n\_estimators': 150\} & 0.8929 & 0.8024 & 0.8659 & 2.3253 & 7.2226 \\
+AdaBoost & \{'n\_estimators': 1000, 'learning\_rate': 1.0\} & 0.7975 & 0.7950 & 0.8623 & 25.7971 & 152.1212 \\
+Gradient Boosting & \{'n\_estimators': 750, 'learning\_rate': 0.1, 'max\_depth': 3\} & 0.8461 & 0.8177 & 0.8745 & 30.3662 & 9.2896 \\
+Logistic Regression (Q2 reference) & \{'C': 10, 'class\_weight': None\} & 0.7874 & 0.7834 & 0.8530 & 0.3854 & 1.7981 \\
+\bottomrule
+\end{tabular}}
+\end{table}

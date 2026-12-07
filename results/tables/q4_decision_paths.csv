@@ -1,0 +1,4 @@
+example_val_row,leaf,rule,leaf_train_n,leaf_pct_>50K,val_rows_in_leaf,true_label
+0,3,marital-status_Married-civ-spouse <= 0.50 AND capital-gain <= 7073.50 AND education-num <= 13.50,14758,3.5709445724352897,4940,<=50K
+5,10,marital-status_Married-civ-spouse > 0.50 AND education-num <= 11.50 AND capital-gain <= 5095.50,8599,28.98011396674032,2812,>50K
+2,13,marital-status_Married-civ-spouse > 0.50 AND education-num > 11.50 AND capital-gain <= 5095.50,3744,65.41132478632478,1280,>50K

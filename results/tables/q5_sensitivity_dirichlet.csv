@@ -1,0 +1,5 @@
+model,pct_of_draws_winning
+Logistic Regression,46.760000000000005
+Decision Tree,22.939999999999998
+Naive Bayes,22.86
+Gradient Boosting,7.4399999999999995

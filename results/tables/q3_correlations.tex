@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Predictor pairs with $|r|>0.5$ and each predictor's correlation with the target.}
+\label{tab:q3_correlations}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lll}
+\toprule
+feature\_a & feature\_b & pearson\_r \\
+\midrule
+Latitude & Longitude & -0.9247 \\
+AveRooms & AveBedrms & 0.8476 \\
+MedInc & MedHouseVal (target) & 0.6881 \\
+AveRooms & MedHouseVal (target) & 0.1519 \\
+Latitude & MedHouseVal (target) & -0.1442 \\
+HouseAge & MedHouseVal (target) & 0.1056 \\
+AveBedrms & MedHouseVal (target) & -0.0467 \\
+Longitude & MedHouseVal (target) & -0.0460 \\
+Population & MedHouseVal (target) & -0.0246 \\
+AveOccup & MedHouseVal (target) & -0.0237 \\
+\bottomrule
+\end{tabular}}
+\end{table}

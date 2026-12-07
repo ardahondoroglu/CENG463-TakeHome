@@ -1,0 +1,21 @@
+{
+  "leak_key_cols": [
+    "age",
+    "occupation",
+    "hours-per-week",
+    "education-num",
+    "workclass"
+  ],
+  "leak_key_train_distinct": 18090,
+  "leak_key_train_singletons": 14154,
+  "n_exact_duplicates": 52,
+  "education_one_to_one": true,
+  "n_raw": 48842,
+  "n_exact_duplicates_removed": 52,
+  "n_used": 48790,
+  "partition_sizes": {
+    "train": 29274,
+    "val": 9758,
+    "test": 9758
+  }
+}

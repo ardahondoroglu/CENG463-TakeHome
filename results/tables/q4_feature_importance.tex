@@ -1,0 +1,52 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Built-in impurity importance (aggregated over one-hot columns) vs. permutation importance on validation (10 repeats).}
+\label{tab:q4_feature_importance}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+model & feature & MDI (impurity, train) & permutation (val Macro-F1 drop) & permutation\_sd \\
+\midrule
+Decision Tree & age & 0.0400 & 0.0314 & 0.0020 \\
+Decision Tree & workclass & 0.0070 & 0.0027 & 0.0008 \\
+Decision Tree & fnlwgt & 0.0039 & 0.0014 & 0.0008 \\
+Decision Tree & education-num & 0.2188 & 0.0507 & 0.0027 \\
+Decision Tree & marital-status & 0.4111 & 0.1042 & 0.0041 \\
+Decision Tree & occupation & 0.0327 & 0.0202 & 0.0032 \\
+Decision Tree & relationship & 0.0056 & 0.0006 & 0.0003 \\
+Decision Tree & race & 0 & 0 & 0 \\
+Decision Tree & sex & 0.0005 & 0 & 0 \\
+Decision Tree & capital-gain & 0.1872 & 0.0578 & 0.0018 \\
+Decision Tree & capital-loss & 0.0595 & 0.0132 & 0.0015 \\
+Decision Tree & hours-per-week & 0.0330 & 0.0172 & 0.0025 \\
+Decision Tree & native-country & 0.0006 & 0.0008 & 0.0006 \\
+Random Forest & age & 0.0790 & 0.0344 & 0.0017 \\
+Random Forest & workclass & 0.0285 & 0.0038 & 0.0010 \\
+Random Forest & fnlwgt & 0.0855 & 0.0015 & 0.0019 \\
+Random Forest & education-num & 0.1660 & 0.0549 & 0.0028 \\
+Random Forest & marital-status & 0.2931 & 0.1021 & 0.0042 \\
+Random Forest & occupation & 0.0561 & 0.0284 & 0.0031 \\
+Random Forest & relationship & 0.0107 & 0.0003 & 0.0006 \\
+Random Forest & race & 0.0080 & 0.0002 & 0.0006 \\
+Random Forest & sex & 0.0067 & 4.34e-05 & 0.0005 \\
+Random Forest & capital-gain & 0.1433 & 0.0587 & 0.0020 \\
+Random Forest & capital-loss & 0.0539 & 0.0213 & 0.0013 \\
+Random Forest & hours-per-week & 0.0536 & 0.0197 & 0.0020 \\
+Random Forest & native-country & 0.0154 & 0.0019 & 0.0006 \\
+Gradient Boosting & age & 0.0580 & 0.0344 & 0.0021 \\
+Gradient Boosting & workclass & 0.0106 & 0.0070 & 0.0010 \\
+Gradient Boosting & fnlwgt & 0.0222 & 0.0024 & 0.0016 \\
+Gradient Boosting & education-num & 0.1878 & 0.0445 & 0.0027 \\
+Gradient Boosting & marital-status & 0.3556 & 0.0743 & 0.0032 \\
+Gradient Boosting & occupation & 0.0435 & 0.0288 & 0.0037 \\
+Gradient Boosting & relationship & 0.0089 & 0.0073 & 0.0013 \\
+Gradient Boosting & race & 0.0017 & 0.0008 & 0.0006 \\
+Gradient Boosting & sex & 0.0020 & 0.0061 & 0.0012 \\
+Gradient Boosting & capital-gain & 0.1956 & 0.0676 & 0.0023 \\
+Gradient Boosting & capital-loss & 0.0653 & 0.0246 & 0.0013 \\
+Gradient Boosting & hours-per-week & 0.0398 & 0.0181 & 0.0025 \\
+Gradient Boosting & native-country & 0.0089 & 0.0026 & 0.0013 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Regression metrics on train and validation (MAE/RMSE in \$100k unless marked USD).}
+\label{tab:q3_metrics}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllllllll}
+\toprule
+model & train\_MAE & train\_RMSE & train\_R2 & val\_MAE & val\_RMSE & val\_R2 & val\_MAE\_USD & val\_RMSE\_USD \\
+\midrule
+Dummy (mean) & 0.912 & 1.154 & 0 & 0.914 & 1.157 & -1.87e-07 & 91422.547 & 115744.928 \\
+OLS & 0.527 & 0.718 & 0.613 & 0.528 & 0.727 & 0.606 & 52812.753 & 72668.649 \\
+Ridge & 0.527 & 0.718 & 0.613 & 0.528 & 0.727 & 0.606 & 52810.906 & 72666.237 \\
+Lasso & 0.527 & 0.718 & 0.613 & 0.528 & 0.726 & 0.606 & 52821.306 & 72647.812 \\
+Decision Tree & 0.328 & 0.497 & 0.815 & 0.405 & 0.606 & 0.726 & 40511.844 & 60589.034 \\
+Random Forest & 0.123 & 0.185 & 0.974 & 0.339 & 0.497 & 0.816 & 33867.029 & 49713.070 \\
+\bottomrule
+\end{tabular}}
+\end{table}

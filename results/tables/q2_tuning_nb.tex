@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Validation tuning grid for Naive Bayes (sorted by validation Macro-F1).}
+\label{tab:q2_tuning_nb}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llllllll}
+\toprule
+rep & var\_smoothing & train\_macro\_f1 & val\_macro\_f1 & val\_accuracy & fit\_time\_s & alpha & n\_bins \\
+\midrule
+multinomial & -- & 0.7725 & 0.7718 & 0.8160 & 0.1987 & 0.0100 & 20 \\
+multinomial & -- & 0.7725 & 0.7717 & 0.8159 & 0.2000 & 0.1000 & 20 \\
+multinomial & -- & 0.7727 & 0.7716 & 0.8158 & 0.1970 & 1 & 20 \\
+multinomial & -- & 0.7716 & 0.7706 & 0.8149 & 0.1992 & 10 & 20 \\
+multinomial & -- & 0.7623 & 0.7528 & 0.8004 & 0.1892 & 0.1000 & 10 \\
+multinomial & -- & 0.7623 & 0.7528 & 0.8004 & 0.2048 & 0.0100 & 10 \\
+multinomial & -- & 0.7621 & 0.7527 & 0.8003 & 0.1899 & 1 & 10 \\
+multinomial & -- & 0.7610 & 0.7524 & 0.7999 & 0.1904 & 10 & 10 \\
+multinomial & -- & 0.7578 & 0.7501 & 0.7978 & 0.1839 & 0.0100 & 5 \\
+multinomial & -- & 0.7578 & 0.7501 & 0.7978 & 0.1851 & 0.1000 & 5 \\
+multinomial & -- & 0.7583 & 0.7500 & 0.7977 & 0.1861 & 1 & 5 \\
+multinomial & -- & 0.7577 & 0.7498 & 0.7974 & 0.1926 & 10 & 5 \\
+gaussian & 0.1000 & 0.7484 & 0.7431 & 0.7822 & 0.1961 & -- & -- \\
+gaussian & 0.0100 & 0.7519 & 0.7396 & 0.7759 & 0.2098 & -- & -- \\
+gaussian & 0.0010 & 0.7275 & 0.7215 & 0.7540 & 0.1958 & -- & -- \\
+gaussian & 1.00e-06 & 0.6715 & 0.6703 & 0.6926 & 0.1938 & -- & -- \\
+gaussian & 1.00e-09 & 0.6473 & 0.6496 & 0.6685 & 0.1990 & -- & -- \\
+\bottomrule
+\end{tabular}}
+\end{table}

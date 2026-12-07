@@ -1,0 +1,25 @@
+perturbation,winner
+performance x0.0,Naive Bayes
+performance x0.5,Naive Bayes
+performance x1.5,Decision Tree
+performance x2.0,Gradient Boosting
+robustness x0.0,Logistic Regression
+robustness x0.5,Logistic Regression
+robustness x1.5,Naive Bayes
+robustness x2.0,Naive Bayes
+interpretability x0.0,Decision Tree
+interpretability x0.5,Decision Tree
+interpretability x1.5,Logistic Regression
+interpretability x2.0,Logistic Regression
+cost x0.0,Logistic Regression
+cost x0.5,Logistic Regression
+cost x1.5,Logistic Regression
+cost x2.0,Logistic Regression
+complexity x0.0,Decision Tree
+complexity x0.5,Logistic Regression
+complexity x1.5,Logistic Regression
+complexity x2.0,Logistic Regression
+equal weights,Naive Bayes
+performance only,Gradient Boosting
+"ratio-to-best normalisation, chosen weights",Naive Bayes
+"ratio-to-best normalisation, measured criteria only (perf, robust, cost)",Naive Bayes

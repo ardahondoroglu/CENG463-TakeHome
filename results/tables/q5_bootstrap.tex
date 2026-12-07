@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Paired bootstrap of the Macro-F1 difference (A $-$ B). Sampling unit: one validation example (9758 rows); 2000 resamples; percentile 95\% CI.}
+\label{tab:q5_bootstrap}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+model\_A & model\_B & observed\_diff & boot\_mean & ci95\_low & ci95\_high & pct\_resamples\_A\_better \\
+\midrule
+Gradient Boosting & Random Forest & 0.0153 & 0.0154 & 0.0089 & 0.0218 & 100 \\
+Gradient Boosting & Logistic Regression & 0.0343 & 0.0343 & 0.0272 & 0.0415 & 100 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Controlled experiment: a near-duplicate of MedInc (r$\approx$0.999) is added; standardised coefficients over 100 bootstrap resamples of the training set.}
+\label{tab:q3_correlated_copy}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+model & coef\_MedInc\_mean & coef\_MedInc\_sd & coef\_copy\_mean & coef\_copy\_sd & sum\_mean & pct\_copy\_zero \\
+\midrule
+OLS & 0.9683 & 0.1268 & -0.1166 & 0.1286 & 0.8517 & 0 \\
+Ridge & 0.8763 & 0.1053 & -0.0246 & 0.1071 & 0.8517 & 0 \\
+Lasso & 0.8375 & 0.0283 & 0.0097 & 0.0244 & 0.8472 & 79 \\
+\bottomrule
+\end{tabular}}
+\end{table}

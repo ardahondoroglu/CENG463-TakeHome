@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{5-fold stratified CV (seed 42) on the 39032 train+validation rows; SD uses ddof=1 across folds.}
+\label{tab:q5_cv}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llllll}
+\toprule
+model & cv\_macro\_f1\_mean & cv\_macro\_f1\_sd & cv\_accuracy\_mean & cv\_accuracy\_sd & mean\_fit\_time\_s \\
+\midrule
+Logistic Regression & 0.7855 & 0.0061 & 0.8536 & 0.0044 & 0.4069 \\
+Naive Bayes & 0.7710 & 0.0070 & 0.8152 & 0.0065 & 0.2241 \\
+k-NN & 0.7755 & 0.0082 & 0.8459 & 0.0050 & 0.1950 \\
+Decision Tree & 0.7925 & 0.0073 & 0.8586 & 0.0039 & 0.3413 \\
+Random Forest & 0.8002 & 0.0063 & 0.8648 & 0.0041 & 2.5194 \\
+AdaBoost & 0.7937 & 0.0039 & 0.8619 & 0.0027 & 33.4391 \\
+Gradient Boosting & 0.8166 & 0.0063 & 0.8742 & 0.0040 & 38.7115 \\
+\bottomrule
+\end{tabular}}
+\end{table}

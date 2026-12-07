@@ -1,0 +1,9 @@
+check,value
+exact duplicate rows (features + label),52
+duplicate feature vectors,57
+duplicate feature groups with conflicting labels,5
+capital-gain == 99999 (top-coded),244
+hours-per-week == 99,137
+age == 90 (top-coded),55
+rows with any missing value,3620
+education <-> education-num one-to-one,True

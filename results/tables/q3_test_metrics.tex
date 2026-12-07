@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Final test-set metrics of the frozen regression models (refitted on train+validation).}
+\label{tab:q3_test_metrics}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+model & test\_MAE & test\_RMSE & test\_R2 & test\_RMSE\_USD \\
+\midrule
+Dummy (mean) & 0.909 & 1.149 & -1.86e-05 & 114878.369 \\
+OLS & 0.536 & 0.743 & 0.582 & 74275.883 \\
+Ridge & 0.536 & 0.743 & 0.582 & 74272.145 \\
+Lasso & 0.537 & 0.742 & 0.583 & 74218.366 \\
+Decision Tree & 0.407 & 0.604 & 0.724 & 60398.106 \\
+Random Forest & 0.334 & 0.496 & 0.813 & 49612.297 \\
+\bottomrule
+\end{tabular}}
+\end{table}

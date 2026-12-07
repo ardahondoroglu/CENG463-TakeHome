@@ -1,0 +1,41 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{5-fold CV RMSE (\$100k) on the training partition over the alpha grids.}
+\label{tab:q3_ridge_lasso_cv}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llll}
+\toprule
+model & alpha & cv\_RMSE & cv\_RMSE\_sd \\
+\midrule
+Ridge & 0.0010 & 0.7196 & 0.0133 \\
+Ridge & 0.0032 & 0.7196 & 0.0133 \\
+Ridge & 0.0100 & 0.7196 & 0.0133 \\
+Ridge & 0.0316 & 0.7196 & 0.0133 \\
+Ridge & 0.1000 & 0.7196 & 0.0133 \\
+Ridge & 0.3162 & 0.7196 & 0.0133 \\
+Ridge & 1 & 0.7196 & 0.0133 \\
+Ridge & 3.1623 & 0.7196 & 0.0133 \\
+Ridge & 10 & 0.7196 & 0.0133 \\
+Ridge & 31.6228 & 0.7197 & 0.0134 \\
+Ridge & 100 & 0.7209 & 0.0137 \\
+Ridge & 316.2278 & 0.7279 & 0.0142 \\
+Ridge & 1000 & 0.7528 & 0.0142 \\
+Ridge & 3162.2777 & 0.8039 & 0.0133 \\
+Ridge & 10000 & 0.8965 & 0.0131 \\
+Lasso & 0.0001 & 0.7196 & 0.0133 \\
+Lasso & 0.0002 & 0.7196 & 0.0133 \\
+Lasso & 0.0005 & 0.7196 & 0.0133 \\
+Lasso & 0.0010 & 0.7196 & 0.0133 \\
+Lasso & 0.0022 & 0.7196 & 0.0134 \\
+Lasso & 0.0046 & 0.7200 & 0.0135 \\
+Lasso & 0.0100 & 0.7225 & 0.0139 \\
+Lasso & 0.0215 & 0.7345 & 0.0146 \\
+Lasso & 0.0464 & 0.7701 & 0.0156 \\
+Lasso & 0.1000 & 0.8169 & 0.0148 \\
+Lasso & 0.2154 & 0.8594 & 0.0132 \\
+Lasso & 0.4642 & 0.9527 & 0.0149 \\
+Lasso & 1 & 1.1544 & 0.0168 \\
+\bottomrule
+\end{tabular}}
+\end{table}

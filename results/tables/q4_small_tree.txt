@@ -1,0 +1,22 @@
+|--- marital-status_Married-civ-spouse <= 0.50
+|   |--- capital-gain <= 7073.50
+|   |   |--- education-num <= 13.50
+|   |   |   |--- class: 0
+|   |   |--- education-num >  13.50
+|   |   |   |--- class: 0
+|   |--- capital-gain >  7073.50
+|   |   |--- relationship_Not-in-family <= 0.50
+|   |   |   |--- class: 1
+|   |   |--- relationship_Not-in-family >  0.50
+|   |   |   |--- class: 1
+|--- marital-status_Married-civ-spouse >  0.50
+|   |--- education-num <= 11.50
+|   |   |--- capital-gain <= 5095.50
+|   |   |   |--- class: 0
+|   |   |--- capital-gain >  5095.50
+|   |   |   |--- class: 1
+|   |--- education-num >  11.50
+|   |   |--- capital-gain <= 5095.50
+|   |   |   |--- class: 1
+|   |   |--- capital-gain >  5095.50
+|   |   |   |--- class: 1

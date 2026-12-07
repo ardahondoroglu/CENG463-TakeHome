@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Controlled leakage demonstration (Logistic Regression, C=1). Rows marked INVALID are deliberately wrong procedures used only to show the effect of leakage; the test set is not used.}
+\label{tab:q1_leakage_demo}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llllll}
+\toprule
+procedure & status & cv\_macro\_f1\_mean & cv\_macro\_f1\_sd & val\_macro\_f1 & val\_roc\_auc \\
+\midrule
+A: preprocessing fit inside each training fold & VALID & 0.7841 & 0.0038 & 0.7830 & 0.9053 \\
+A: preprocessing fit on all development rows & INVALID & 0.7845 & 0.0037 & 0.7836 & 0.9054 \\
+B: cross-fitted target encoding, training fold only & VALID & 0.7837 & 0.0033 & 0.7818 & 0.9062 \\
+B: target mean per key on all training rows (no cross-fitting) & INVALID & 0.9277 & 0.0016 & 0.6688 & 0.8336 \\
+B: target mean per key on train+validation rows & INVALID & 0.9212 & 0.0025 & 0.9185 & 0.9842 \\
+\bottomrule
+\end{tabular}}
+\end{table}
